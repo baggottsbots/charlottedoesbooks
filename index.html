@@ -545,7 +545,7 @@ el('path',{d:'M'+x+' '+p[1]+'c'+d+' '+h*.3+' '+(-d)+' '+h*.7+' '+d*.4+' '+h,stro
 var nav=document.getElementById('nav'),pre=document.getElementById('pre');
 document.getElementById('burger').onclick=function(){nav.classList.toggle('open')};
 [].forEach.call(document.querySelectorAll('.links a'),function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
-window.addEventListener('scroll',function(){nav.classList.toggle('on',window.scrollY>40)},{passive:true});
+
 
 var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(!window.gsap||reduce){if(pre)pre.style.display='none';return}
