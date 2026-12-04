@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://charlottedoesbooks.com/restaurant-bookkeeping-hilton-head/</loc>
+    <lastmod>2026-12-04T19:37:24.334Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://charlottedoesbooks.com/short-term-rental-bookkeeping-hilton-head/</loc>
     <lastmod>2026-12-04T19:37:16.329Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -53,11 +58,6 @@
   <url>
     <loc>https://charlottedoesbooks.com/contractor-bookkeeping-bluffton/</loc>
     <lastmod>2026-12-04T19:34:27.153Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://charlottedoesbooks.com/restaurant-bookkeeping-hilton-head/</loc>
-    <lastmod>2026-12-04T19:34:24.500Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
