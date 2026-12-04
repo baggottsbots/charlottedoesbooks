@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://charlottedoesbooks.com/faq/</loc>
+    <lastmod>2026-12-04T19:37:39.651Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://charlottedoesbooks.com/contractor-bookkeeping-bluffton/</loc>
     <lastmod>2026-12-04T19:37:32.268Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -53,11 +58,6 @@
   <url>
     <loc>https://charlottedoesbooks.com/about-charlotte-quattrocchi/</loc>
     <lastmod>2026-12-04T19:35:56.856Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://charlottedoesbooks.com/faq/</loc>
-    <lastmod>2026-12-04T19:34:32.915Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
