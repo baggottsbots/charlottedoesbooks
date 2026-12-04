@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baggottsbots.github.io/charlottedoesbooks/sitemap.xml
+Sitemap: https://charlottedoesbooks.com/sitemap.xml
