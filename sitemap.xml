@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://charlottedoesbooks.com/bookkeeping-hilton-head-island/</loc>
+    <lastmod>2026-12-04T19:36:29.259Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://charlottedoesbooks.com/notary-services-hilton-head-bluffton/</loc>
     <lastmod>2026-12-04T19:36:18.338Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -53,11 +58,6 @@
   <url>
     <loc>https://charlottedoesbooks.com/bookkeeping-bluffton-sc/</loc>
     <lastmod>2026-12-04T19:34:10.520Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://charlottedoesbooks.com/bookkeeping-hilton-head-island/</loc>
-    <lastmod>2026-12-04T19:34:08.158Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
